@@ -1,0 +1,17 @@
+# .NET build output
+bin/
+obj/
+.vs/
+*.user
+*.suo
+
+# Angular / Node
+node_modules/
+dist/
+.angular/
+out-tsc/
+
+# Local settings and secrets
+.env
+.env.*
+!.env.example
